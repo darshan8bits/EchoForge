@@ -1,8 +1,8 @@
-Day1:
+### Day 1:
 
-* Set up the EchoForge project structure and Git repository.\
-* Installed Python 3.11, created a virtual environment, and configured dependencies.\
-* Downloaded and inspected the DCASE 2025 fan dataset (1,000 training, 200 test, 100 supplemental WAV files).\
-* Verified training metadata consistency. 1,000 unique entries matching 1,000 training recordings.\
-* Studied waveforms, sampling rate, Fourier Transforms, frequency, FFT, and the Shannon-Nyquist theorem.\
+* Set up the EchoForge project structure and Git repository.
+* Installed Python 3.11, created a virtual environment, and configured dependencies.
+* Downloaded and inspected the DCASE 2025 fan dataset (1,000 training, 200 test, 100 supplemental WAV files).
+* Verified training metadata consistency. 1,000 unique entries matching 1,000 training recordings.
+* Studied waveforms, sampling rate, Fourier Transforms, frequency, FFT, and the Shannon-Nyquist theorem.
 * Visualised the waveform and frequency spectrum.
