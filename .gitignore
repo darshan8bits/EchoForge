@@ -1,0 +1,43 @@
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Data and audio
+ml/data/
+*.wav
+*.mp3
+*.flac
+
+# Models and experiments
+models/
+*.onnx
+*.pt
+*.pth
+*.ckpt
+mlruns/
+
+# Frontend dependencies
+node_modules/
+dist/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

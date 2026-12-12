@@ -1,0 +1,7 @@
+pyproject.toml
+src/acoustic/__init__.py
+src/echoforge_ml.egg-info/PKG-INFO
+src/echoforge_ml.egg-info/SOURCES.txt
+src/echoforge_ml.egg-info/dependency_links.txt
+src/echoforge_ml.egg-info/requires.txt
+src/echoforge_ml.egg-info/top_level.txt
