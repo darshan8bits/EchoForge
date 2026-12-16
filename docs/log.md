@@ -23,3 +23,6 @@
 * Executed the Fan reference detector with k=5 and k=10. Obtained ROC-AUC scores of 0.5265 and 0.5663, respectively. Recorded exploratory results and bootstrap confidence intervals.
 * Achieved 42/42 passing tests. Generated per-recording anomaly scores at reports/scores/fan_reference.csv. Documented the exploratory test-set comparison and froze the baseline against further test-driven tuning.
 
+### Day 4:
+* aborted
+
